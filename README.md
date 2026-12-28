@@ -115,4 +115,5 @@ The project demonstrates how NLP and machine learning techniques can be applied 
 **Domain:** Data Analytics
 
 [GitHub Profile](https://github.com/PranjalChavle)
-[link
+[LinkedIn](https://www.linkedin.com/in/pranjal-chavle-35abb11bb/)
+
